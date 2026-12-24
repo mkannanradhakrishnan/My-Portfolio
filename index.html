@@ -4,50 +4,80 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kannan Radhakrishnan M &#8212; CSE Student &amp; Full Stack Developer</title>
-<meta name="description" content="Portfolio of Kannan Radhakrishnan M, a B.E. Computer Science and Engineering student building full-stack and AI-powered web experiences.">
-<meta property="og:title" content="Kannan Radhakrishnan M &#8212; Portfolio">
-<meta property="og:description" content="CSE student exploring full-stack and AI-based development. See real-world projects and learning journey.">
+<meta name="description" content="Portfolio of Kannan Radhakrishnan M, a B.E. Computer Science and Engineering student building high-impact full-stack and AI-powered web applications.">
+<meta property="og:title" content="Kannan Radhakrishnan M &#8212; Cyber Portfolio">
+<meta property="og:description" content="CSE student exploring full-stack engineering and intelligent AI web experiences. Discover live projects and developer journey.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#128640;</text></svg>">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<!-- Zyrolix High-Tech HUD Preloader -->
 <div id="page-loader" class="page-loader" aria-hidden="true">
 	<div class="loader-content">
 		<div class="loader-logo">
 			<span class="loader-monogram">KRM</span>
 			<div class="loader-ring"></div>
+			<div class="loader-radar"></div>
+		</div>
+		<div class="loader-counter-wrap">
+			<span id="loader-percent" class="loader-percent">00</span><span class="loader-unit">%</span>
 		</div>
 		<div class="loader-bar-wrap">
-			<div class="loader-bar"></div>
+			<div id="loader-bar-fill" class="loader-bar"></div>
 		</div>
-		<div class="loader-text"><span class="loader-cursor">INITIALIZING PORTFOLIO...</span></div>
+		<div class="loader-terminal">
+			<span class="loader-prompt">&gt;</span> <span id="loader-log" class="loader-log">INITIALIZING NEURAL NET...</span>
+		</div>
 	</div>
 </div>
+
+<!-- Scroll Progress Glow Bar -->
 <div id="scroll-progress"></div>
+
+<!-- Interactive Constellation Network Canvas -->
+<canvas id="cyber-canvas" class="cyber-canvas" aria-hidden="true"></canvas>
+
+<!-- Buttery Cursor Glow Follower -->
 <div id="cursor-glow"></div>
+
+<!-- Ambient Sci-Fi Lighting & Perspective Grid Floor -->
 <div class="grain"></div>
 <div class="bg-fx" aria-hidden="true">
 	<div class="orb orb-1"></div>
 	<div class="orb orb-2"></div>
 	<div class="orb orb-3"></div>
-	<div class="grid-fx"></div>
+	<div class="cyber-grid-floor"></div>
 </div>
 
+<!-- Modern Glassmorphic Cyber Header -->
 <header>
 	<nav class="wrap">
-		<a class="logo" href="#top">KRM</a>
+		<a class="logo" href="#top">
+			<span class="logo-bracket">[</span><span class="logo-text">KRM</span><span class="logo-bracket">]</span>
+			<span class="logo-badge">DEV.SYS</span>
+		</a>
 		<ul class="nav-links">
 			<li><a href="#about">About</a></li>
 			<li><a href="#skills">Skills</a></li>
 			<li><a href="#projects">Projects</a></li>
+			<li><a href="#journey">Journey</a></li>
 			<li><a href="#contact">Contact</a></li>
 			<li><a href="https://github.com/mkannanradhakrishnan" target="_blank" rel="noreferrer">GitHub</a></li>
 		</ul>
-		<a class="nav-cta" href="tel:+919342709599">Call me</a>
+		<div class="nav-right">
+			<div class="nav-status-pill">
+				<span class="status-pulse-dot"></span>
+				<span class="status-text">AVAILABLE</span>
+			</div>
+			<a class="nav-cta" href="tel:+919342709599">
+				<span>Call me</span>
+				<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+			</a>
+		</div>
 		<button class="burger" aria-label="Toggle navigation menu">
 			<span></span>
 			<span></span>
@@ -56,98 +86,297 @@
 	</nav>
 </header>
 
+<!-- Mobile Drawer Menu -->
 <div class="mobile-menu" aria-hidden="true">
 	<a href="#about">About</a>
 	<a href="#skills">Skills</a>
 	<a href="#projects">Projects</a>
+	<a href="#journey">Journey</a>
 	<a href="#contact">Contact</a>
 	<a href="https://github.com/mkannanradhakrishnan" target="_blank" rel="noreferrer">GitHub</a>
 	<a class="btn btn-primary" href="tel:+919342709599">Call me</a>
 </div>
 
 <main id="top">
+	<!-- Hero Section with Zyrolix Visual Architecture -->
 	<section class="hero">
 		<div class="wrap hero-grid">
 			<div class="hero-copy">
-				<div class="eyebrow"><span class="dot"></span> <span class="typewriter-text" data-text="CSE STUDENT · FULL STACK DEVELOPER">CSE STUDENT · FULL STACK DEVELOPER</span></div>
-				<h1 class="hero-name"><span class="line">Kannan</span><span class="line grad">Radhakrishnan</span></h1>
-				<div class="role-line"><span id="typed-role">Building useful digital experiences</span><span class="cursor-bar"></span></div>
-				<p class="hero-intro">I explore full-stack development and AI-powered products, turning thoughtful ideas into clean, practical web experiences.</p>
+				<!-- Live HUD Status Pill -->
+				<div class="hud-status-pill">
+					<span class="hud-ping">
+						<span class="hud-ping-core"></span>
+						<span class="hud-ping-ring"></span>
+					</span>
+					<span class="typewriter-text" data-text="CSE STUDENT · FULL STACK &amp; AI DEVELOPER">CSE STUDENT · FULL STACK &amp; AI DEVELOPER</span>
+				</div>
+
+				<!-- Holographic Name Headline -->
+				<h1 class="hero-name">
+					<span class="line">Kannan</span>
+					<span class="line grad grad-zyrolix">Radhakrishnan</span>
+				</h1>
+
+				<!-- Command-Line Style Role Cycler -->
+				<div class="role-line">
+					<span class="role-prompt">$</span>
+					<span id="typed-role">Building useful digital experiences</span>
+					<span class="cursor-bar"></span>
+				</div>
+
+				<p class="hero-intro">Engineering full-stack architectures, high-impact storefronts, and intelligent AI web experiences with modern, clean engineering practices.</p>
+
+				<!-- Action Buttons with Border Beam & Glow -->
 				<div class="btn-row">
-					<a class="btn btn-primary" href="#projects">View my work</a>
-					<a class="btn btn-ghost" href="mailto:mradhakrishnan360@gmail.com">Get in touch</a>
-					<a class="btn btn-ghost" href="https://github.com/mkannanradhakrishnan" target="_blank" rel="noreferrer" aria-label="GitHub Profile">
-						<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block; vertical-align:middle; margin-right:5px;"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-						GitHub
+					<a class="btn btn-primary btn-glow" href="#projects">
+						<span class="btn-text">Explore Projects</span>
+						<span class="btn-arrow">→</span>
+					</a>
+					<a class="btn btn-ghost" href="mailto:mradhakrishnan360@gmail.com">
+						<span>Get In Touch</span>
+						<span class="btn-arrow">↗</span>
+					</a>
+					<a class="btn btn-ghost btn-github-hero" href="https://github.com/mkannanradhakrishnan" target="_blank" rel="noreferrer" aria-label="GitHub Profile">
+						<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+						<span>GitHub</span>
 					</a>
 				</div>
+
+				<!-- Glassmorphic Cyber Metrics Bar -->
 				<div class="hero-stats">
-					<div class="h-stat"><span class="stat-num grad">B.E. CSE</span><span class="stat-lbl">Student Developer</span></div>
+					<div class="h-stat">
+						<span class="stat-num grad">B.E. CSE</span>
+						<span class="stat-lbl">Student Developer</span>
+					</div>
 					<div class="h-stat-div"></div>
-					<div class="h-stat"><span class="stat-num grad">Full Stack</span><span class="stat-lbl">&amp; AI Exploration</span></div>
+					<div class="h-stat">
+						<span class="stat-num grad">Full-Stack</span>
+						<span class="stat-lbl">&amp; AI Explorer</span>
+					</div>
 					<div class="h-stat-div"></div>
-					<div class="h-stat"><span class="stat-num grad">Live</span><span class="stat-lbl">Storefront Built</span></div>
-				</div>
-			</div>
-			<div class="portrait-wrap" aria-label="Kannan Radhakrishnan">
-				<span class="portrait-ring ring-a"></span>
-				<span class="portrait-ring ring-b"></span>
-				<div class="portrait-frame">
-					<div class="portrait-inner">
-						<img src="my.png" onerror="this.src='avatar.svg'" alt="Portrait of Kannan Radhakrishnan">
+					<div class="h-stat">
+						<span class="stat-num grad">Live</span>
+						<span class="stat-lbl">Storefront Deployed</span>
+					</div>
+					<div class="h-stat-div"></div>
+					<div class="h-stat">
+						<span class="stat-num grad">100%</span>
+						<span class="stat-lbl">Vanilla Core Perf</span>
 					</div>
 				</div>
-				<div class="badge-float"><span class="pulse"></span> Open to learning and collaboration</div>
+			</div>
+
+			<!-- Right Column: 3D Holographic Portrait & Developer Code Terminal -->
+			<div class="hero-visual-wrap">
+				<div class="portrait-wrap" aria-label="Kannan Radhakrishnan">
+					<span class="portrait-ring ring-a"></span>
+					<span class="portrait-ring ring-b"></span>
+					<div class="portrait-frame">
+						<div class="portrait-inner">
+							<img src="my.png" onerror="this.src='avatar.svg'" alt="Portrait of Kannan Radhakrishnan">
+						</div>
+					</div>
+					<div class="badge-float badge-float-1"><span class="pulse"></span> Open for Roles &amp; Freelance</div>
+					<div class="badge-float badge-float-2 floating-badge"><span class="badge-icon">⚡</span> Full-Stack Developer</div>
+					<div class="badge-float badge-float-3 floating-badge"><span class="badge-icon">🤖</span> AI Web Integrator</div>
+				</div>
+
+				<!-- Live Interactive Developer Code Terminal (Zyrolix Feature) -->
+				<div class="hero-terminal glass-panel">
+					<div class="terminal-header">
+						<div class="terminal-dots">
+							<span class="dot-red"></span>
+							<span class="dot-yellow"></span>
+							<span class="dot-green"></span>
+						</div>
+						<div class="terminal-title">developer.config.ts</div>
+						<button class="terminal-copy-btn" id="copy-code-btn" title="Copy code" aria-label="Copy snippet">
+							<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+							<span class="copy-tooltip">Copied!</span>
+						</button>
+					</div>
+					<div class="terminal-body">
+						<pre><code><span class="token-keyword">export const</span> <span class="token-var">developer</span> = {
+  <span class="token-prop">name</span>: <span class="token-str">'Kannan Radhakrishnan M'</span>,
+  <span class="token-prop">education</span>: <span class="token-str">'B.E. Computer Science'</span>,
+  <span class="token-prop">stack</span>: [<span class="token-str">'HTML5'</span>, <span class="token-str">'CSS3'</span>, <span class="token-str">'JS ES6+'</span>, <span class="token-str">'Node.js'</span>, <span class="token-str">'React'</span>],
+  <span class="token-prop">ai_tools</span>: [<span class="token-str">'Gemini API'</span>, <span class="token-str">'Web Audio'</span>, <span class="token-str">'NLP Intent'</span>],
+  <span class="token-prop">status</span>: <span class="token-accent">'Building Next-Gen Web'</span>
+};</code></pre>
+					</div>
+				</div>
 			</div>
 		</div>
-		<div class="scroll-cue" aria-hidden="true">SCROLL<span class="bar"></span></div>
+		<div class="scroll-cue" aria-hidden="true">
+			<span>SCROLL</span>
+			<span class="bar"></span>
+		</div>
 	</section>
 
+	<!-- Section 01: About Me -->
 	<section id="about" class="reveal">
 		<div class="wrap">
 			<div class="sec-head">
-				<span class="sec-label">01 / ABOUT</span>
+				<span class="sec-label">// 01. ABOUT DISCIPLINE</span>
 				<h2 class="sec-title">Curious by nature, practical by habit.</h2>
-				<p class="sec-sub">I enjoy learning how systems work and shaping that knowledge into products people can actually use.</p>
+				<p class="sec-sub">Bridging algorithmic thinking with human-centered product craft to build fast, intuitive digital solutions.</p>
 			</div>
 			<div class="about-grid">
-				<p class="about-text">I am a Computer Science and Engineering student focused on building a strong foundation across frontend, backend, and emerging AI technologies. Every project is an opportunity to learn, simplify, and make something a little better.</p>
-				<div class="about-card">
-					<div class="about-row"><div class="about-icon">⌘</div><div><h4>Problem solver</h4><p>Breaking complex ideas into clear, usable pieces.</p></div></div>
-					<div class="about-row"><div class="about-icon">↗</div><div><h4>Always learning</h4><p>Growing through projects, experiments, and feedback.</p></div></div>
-					<div class="about-row"><div class="about-icon">✦</div><div><h4>Detail focused</h4><p>Caring about both the code and the experience.</p></div></div>
+				<p class="about-text">I am a Computer Science and Engineering student focused on building a deep, resilient foundation across frontend engineering, backend data pipelines, and emerging artificial intelligence paradigms. Every project is an opportunity to reduce latency, simplify architectures, and craft memorable experiences.</p>
+				<div class="about-card glass-panel spotlight-card">
+					<div class="about-row">
+						<div class="about-icon">⌘</div>
+						<div>
+							<h4>Problem Solver &amp; Builder</h4>
+							<p>Deconstructing complex engineering challenges into modular, maintainable, and high-performance components.</p>
+						</div>
+					</div>
+					<div class="about-row">
+						<div class="about-icon">↗</div>
+						<div>
+							<h4>Continuous Evolution</h4>
+							<p>Expanding skills rapidly through live client deployments, code reviews, and AI prototyping experiments.</p>
+						</div>
+					</div>
+					<div class="about-row">
+						<div class="about-icon">✦</div>
+						<div>
+							<h4>Obsessed with Detail</h4>
+							<p>Caring about pixel perfection, fluid micro-interactions, accessibility, and clean underlying code.</p>
+						</div>
+					</div>
 				</div>
 			</div>
 		</div>
 	</section>
 
+	<!-- Section 02: Technical Matrix & Skills with Energy Progress Meters -->
 	<section id="skills" class="reveal">
 		<div class="wrap">
-			<div class="sec-head"><span class="sec-label">02 / SKILLS</span><h2 class="sec-title">Tools for turning ideas into reality.</h2></div>
-			<div class="skill-grid">
-				<article class="skill-card"><div class="skill-glyph">FE</div><h3>Frontend</h3><p>Responsive interfaces with HTML, CSS, JavaScript, and modern component patterns.</p></article>
-				<article class="skill-card"><div class="skill-glyph">BE</div><h3>Backend</h3><p>Learning to design reliable APIs, data flows, and full-stack applications.</p></article>
-				<article class="skill-card"><div class="skill-glyph">AI</div><h3>AI exploration</h3><p>Experimenting with intelligent features that make products more helpful.</p></article>
+			<div class="sec-head">
+				<span class="sec-label">// 02. TECHNICAL MATRIX</span>
+				<h2 class="sec-title">Tools engineered for modern performance.</h2>
+				<p class="sec-sub">Comprehensive technical capabilities across interface design, server-side systems, and AI APIs.</p>
 			</div>
-			<div class="learning-row"><div class="learning-label">CURRENTLY LEARNING</div><div class="learning-grid"><div class="learn-card"><span class="name">React</span><span class="learn-tag">IN PROGRESS</span></div><div class="learn-card"><span class="name">Node.js</span><span class="learn-tag">IN PROGRESS</span></div><div class="learn-card"><span class="name">System design</span><span class="learn-tag">EXPLORING</span></div></div></div>
+			
+			<div class="skill-grid">
+				<!-- Skill Card 1: Frontend -->
+				<article class="skill-card glass-panel spotlight-card">
+					<div class="skill-head">
+						<div class="skill-glyph">FE</div>
+						<span class="skill-level-badge">95% PROFICIENCY</span>
+					</div>
+					<h3>Frontend Architecture</h3>
+					<p>Crafting high-speed, fluid interfaces using semantic HTML5, modern CSS3, ES6+ JavaScript, responsive Flex/Grid layouts, and modular design patterns.</p>
+					
+					<div class="skill-energy-bar">
+						<div class="skill-energy-fill" style="--energy-val: 95%;"></div>
+					</div>
+
+					<div class="skill-pill-wrap">
+						<span class="skill-pill">HTML5 / Semantic</span>
+						<span class="skill-pill">CSS3 / Grid &amp; Flexbox</span>
+						<span class="skill-pill">JavaScript (ES6+)</span>
+						<span class="skill-pill">Component Design</span>
+						<span class="skill-pill">Responsive UX</span>
+					</div>
+				</article>
+
+				<!-- Skill Card 2: Backend -->
+				<article class="skill-card glass-panel spotlight-card">
+					<div class="skill-head">
+						<div class="skill-glyph">BE</div>
+						<span class="skill-level-badge">88% PROFICIENCY</span>
+					</div>
+					<h3>Backend &amp; API Systems</h3>
+					<p>Designing structured data flows, RESTful API endpoints, routing logic, and server workflows using Node.js for dependable full-stack applications.</p>
+					
+					<div class="skill-energy-bar">
+						<div class="skill-energy-fill" style="--energy-val: 88%;"></div>
+					</div>
+
+					<div class="skill-pill-wrap">
+						<span class="skill-pill">Node.js Runtime</span>
+						<span class="skill-pill">RESTful APIs</span>
+						<span class="skill-pill">Data Serialization</span>
+						<span class="skill-pill">System Architecture</span>
+						<span class="skill-pill">Asynchronous Pipelines</span>
+					</div>
+				</article>
+
+				<!-- Skill Card 3: AI & Next-Gen -->
+				<article class="skill-card glass-panel spotlight-card">
+					<div class="skill-head">
+						<div class="skill-glyph">AI</div>
+						<span class="skill-level-badge">92% PROFICIENCY</span>
+					</div>
+					<h3>AI &amp; Interactive Systems</h3>
+					<p>Integrating Google Gemini AI, native Web Audio API sound synthesizers, intent-matching local NLP engines, and conversational micro-interactions.</p>
+					
+					<div class="skill-energy-bar">
+						<div class="skill-energy-fill" style="--energy-val: 92%;"></div>
+					</div>
+
+					<div class="skill-pill-wrap">
+						<span class="skill-pill">Google Gemini API</span>
+						<span class="skill-pill">Web Audio Synth</span>
+						<span class="skill-pill">Intent Matching NLP</span>
+						<span class="skill-pill">Prompt Engineering</span>
+						<span class="skill-pill">3D Perspective FX</span>
+					</div>
+				</article>
+			</div>
+
+			<!-- Learning Acceleration Strip -->
+			<div class="learning-row glass-panel">
+				<div class="learning-label">
+					<span class="learning-beacon"></span>
+					ACTIVE RESEARCH &amp; LEARNING ROADMAP
+				</div>
+				<div class="learning-grid">
+					<div class="learn-card">
+						<span class="name">React</span>
+						<span class="learn-tag">IN PROGRESS</span>
+					</div>
+					<div class="learn-card">
+						<span class="name">Node.js Frameworks</span>
+						<span class="learn-tag">IN PROGRESS</span>
+					</div>
+					<div class="learn-card">
+						<span class="name">Distributed System Design</span>
+						<span class="learn-tag">EXPLORING</span>
+					</div>
+					<div class="learn-card">
+						<span class="name">Multimodal AI Agents</span>
+						<span class="learn-tag">ADVANCED</span>
+					</div>
+				</div>
+			</div>
 		</div>
 	</section>
 
+	<!-- Section 03: Projects with Animated Border Beams & Spotlight Glow -->
 	<section id="projects" class="reveal">
 		<div class="wrap">
 			<div class="sec-head">
-				<span class="sec-label">03 / PROJECTS</span>
-				<h2 class="sec-title">Featured work &amp; technical builds.</h2>
-				<p class="sec-sub">Real-world production storefronts and intelligent web applications built with modern stacks.</p>
+				<span class="sec-label">// 03. FEATURED WORK</span>
+				<h2 class="sec-title">Production builds &amp; intelligent web apps.</h2>
+				<p class="sec-sub">Real-world commercial storefronts and interactive software engineered with speed and polish.</p>
 			</div>
 
 			<div class="projects-grid">
 				<!-- Project 1: Sri Krishna Textiles -->
-				<article class="project-card">
+				<article class="project-card glass-panel spotlight-card">
+					<!-- Animated Light Beam Traveling Around Border -->
+					<div class="border-beam" aria-hidden="true"></div>
+
 					<div class="browser-bar">
 						<span></span><span></span><span></span>
 						<div class="browser-url">sri-krishna-textiles-psk-mu.vercel.app</div>
-						<div class="project-status"><span class="status-dot-live"></span> Live Production</div>
+						<div class="project-status">
+							<span class="status-dot-live"></span>
+							<span>Live Storefront</span>
+						</div>
 					</div>
 					<div class="project-preview preview-skt">
 						<div class="preview-overlay"></div>
@@ -198,12 +427,79 @@
 					</div>
 				</article>
 
-				<!-- Project 2: KRM AI Portfolio & Intelligent Assistant -->
-				<article class="project-card">
+				<!-- Project 2: WorkTrack -->
+				<article class="project-card glass-panel spotlight-card">
+					<!-- Animated Light Beam Traveling Around Border -->
+					<div class="border-beam" aria-hidden="true"></div>
+
+					<div class="browser-bar">
+						<span></span><span></span><span></span>
+						<div class="browser-url">work-track-mauve-psi.vercel.app/login</div>
+						<div class="project-status">
+							<span class="status-dot-live"></span>
+							<span>Live Web App</span>
+						</div>
+					</div>
+					<div class="project-preview preview-worktrack">
+						<div class="preview-overlay"></div>
+						<div class="preview-mark">WorkTrack</div>
+						<span class="preview-badge">Attendance &amp; Payroll System</span>
+					</div>
+					<div class="project-body">
+						<div class="tech-stack-group">
+							<div class="tech-group">
+								<span class="tech-label">CORE MODULES:</span>
+								<div class="tag-row">
+									<span class="tag tag-lang">Employee Login</span>
+									<span class="tag tag-lang">Attendance Tracking</span>
+									<span class="tag tag-lang">Salary Management</span>
+								</div>
+							</div>
+							<div class="tech-group">
+								<span class="tech-label">DEPLOYMENT &amp; TOOLS:</span>
+								<div class="tag-row">
+									<span class="tag tag-tech">Responsive Web App</span>
+									<span class="tag tag-tool">Vercel Deployment</span>
+									<span class="tag tag-tool">Git &amp; GitHub</span>
+								</div>
+							</div>
+						</div>
+
+						<h3>WorkTrack &#8211; Employee Attendance &amp; Salary Management System</h3>
+						<p class="desc">A live web-based management system designed to streamline employee attendance tracking and salary management behind a dedicated login portal.</p>
+
+						<ul class="project-features">
+							<li><span class="pf-icon">✦</span> Dedicated login gateway for accessing employee attendance and salary records</li>
+							<li><span class="pf-icon">✦</span> Centralized tracking for daily employee attendance and payroll workflows</li>
+							<li><span class="pf-icon">✦</span> Deployed live on Vercel for fast, accessible browser-based usage</li>
+						</ul>
+
+						<div class="project-actions">
+							<a class="btn btn-primary" href="https://work-track-mauve-psi.vercel.app/login" target="_blank" rel="noreferrer">
+								🚀 Open WorkTrack
+							</a>
+							<a class="btn btn-ghost" href="https://github.com/mkannanradhakrishnan" target="_blank" rel="noreferrer">
+								🐙 View on GitHub
+							</a>
+							<button type="button" class="btn btn-ghost btn-ask-ai" data-ask-project="WorkTrack">
+								💬 Ask AI About This
+							</button>
+						</div>
+					</div>
+				</article>
+
+				<!-- Project 3: KRM AI Portfolio & Intelligent Assistant -->
+				<article class="project-card glass-panel spotlight-card">
+					<!-- Animated Light Beam Traveling Around Border -->
+					<div class="border-beam" aria-hidden="true"></div>
+
 					<div class="browser-bar">
 						<span></span><span></span><span></span>
 						<div class="browser-url">kannan-portfolio.dev</div>
-						<div class="project-status"><span class="status-dot-live pulse-blue"></span> Active Interactive</div>
+						<div class="project-status">
+							<span class="status-dot-live pulse-blue"></span>
+							<span>Active Interactive</span>
+						</div>
 					</div>
 					<div class="project-preview preview-ai">
 						<div class="preview-overlay"></div>
@@ -255,12 +551,122 @@
 		</div>
 	</section>
 
+	<!-- Section 04: Cyber Highway Journey Roadmap -->
 	<section id="journey" class="reveal">
-		<div class="wrap journey"><div class="sec-head"><span class="sec-label">04 / JOURNEY</span><h2 class="sec-title">Progress is the project.</h2></div><div class="journey-line"><div class="j-item"><div class="j-num">01</div><h4>Learn</h4><p>Build strong fundamentals and stay curious.</p></div><div class="j-item"><div class="j-num">02</div><h4>Build</h4><p>Turn lessons into projects with real purpose.</p></div><div class="j-item"><div class="j-num">03</div><h4>Share</h4><p>Reflect, improve, and grow with others.</p></div></div><p class="journey-quote">“The best way to learn is to <span class="grad">keep building.</span>”</p></div>
+		<div class="wrap journey">
+			<div class="sec-head">
+				<span class="sec-label">// 04. EXPEDITION ROADMAP</span>
+				<h2 class="sec-title">Progress is the continuous build.</h2>
+				<p class="sec-sub">The three iterative operational phases guiding each milestone and technical exploration.</p>
+			</div>
+			
+			<div class="cyber-timeline">
+				<div class="timeline-laser" aria-hidden="true"></div>
+				
+				<div class="timeline-grid">
+					<!-- Step 01 -->
+					<div class="timeline-card glass-panel spotlight-card">
+						<div class="timeline-node">
+							<span class="node-ring"></span>
+							<span class="node-core">01</span>
+						</div>
+						<h4>LEARN // RECEPTIVE</h4>
+						<p>Master computer science core fundamentals, study distributed system trade-offs, and stay intensely curious about emerging developer tools.</p>
+						<span class="timeline-tag">FOUNDATION</span>
+					</div>
+
+					<!-- Step 02 -->
+					<div class="timeline-card glass-panel spotlight-card">
+						<div class="timeline-node">
+							<span class="node-ring"></span>
+							<span class="node-core">02</span>
+						</div>
+						<h4>BUILD // EXECUTE</h4>
+						<p>Translate conceptual understanding into hardened, production-grade applications that solve genuine real-world commerce and user needs.</p>
+						<span class="timeline-tag">APPLICATION</span>
+					</div>
+
+					<!-- Step 03 -->
+					<div class="timeline-card glass-panel spotlight-card">
+						<div class="timeline-node">
+							<span class="node-ring"></span>
+							<span class="node-core">03</span>
+						</div>
+						<h4>SHARE // ITERATE</h4>
+						<p>Publish open source repositories, seek critical feedback, review telemetry, and consistently iterate toward higher benchmarks of software polish.</p>
+						<span class="timeline-tag">GROWTH</span>
+					</div>
+				</div>
+			</div>
+
+			<p class="journey-quote">
+				“The best way to learn is to <span class="grad grad-zyrolix">keep building.</span>”
+			</p>
+		</div>
 	</section>
 </main>
 
-<footer id="contact"><div class="wrap"><p>Let's build something useful together.</p><div class="btn-row"><a class="btn btn-ghost" href="tel:+919342709599">9342709599</a><a class="btn btn-ghost" href="mailto:mradhakrishnan360@gmail.com">mradhakrishnan360@gmail.com</a><a class="btn btn-ghost" href="https://github.com/mkannanradhakrishnan" target="_blank" rel="noreferrer"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block; vertical-align:middle; margin-right:5px;"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a></div></div></footer>
+<!-- Section 05: Initiate Transmission Contact Hub -->
+<footer id="contact">
+	<div class="wrap">
+		<div class="transmission-box glass-panel">
+			<div class="transmission-head">
+				<div class="transmission-status">
+					<span class="status-pulse-dot"></span>
+					<span>TRANSMISSION CHANNEL // SECURE &amp; ACTIVE</span>
+				</div>
+				<h2 class="transmission-title">Ready to construct something remarkable together?</h2>
+				<p class="transmission-sub">Available for full-time roles, software engineering internships, freelance web builds, and ambitious collaborative ventures.</p>
+			</div>
+
+			<!-- Direct Quick-Action Channels -->
+			<div class="contact-channels">
+				<!-- Phone Channel -->
+				<a class="contact-badge glass-panel" href="tel:+919342709599">
+					<div class="contact-icon-box">
+						<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+					</div>
+					<div class="contact-meta">
+						<span class="contact-label">TELEPHONE</span>
+						<span class="contact-val">+91 9342709599</span>
+					</div>
+					<span class="contact-action">Call ↗</span>
+				</a>
+
+				<!-- Email Channel -->
+				<a class="contact-badge glass-panel" href="mailto:mradhakrishnan360@gmail.com">
+					<div class="contact-icon-box">
+						<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+					</div>
+					<div class="contact-meta">
+						<span class="contact-label">EMAIL DIRECT</span>
+						<span class="contact-val">mradhakrishnan360@gmail.com</span>
+					</div>
+					<span class="contact-action">Send ↗</span>
+				</a>
+
+				<!-- GitHub Channel -->
+				<a class="contact-badge glass-panel" href="https://github.com/mkannanradhakrishnan" target="_blank" rel="noreferrer">
+					<div class="contact-icon-box">
+						<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+					</div>
+					<div class="contact-meta">
+						<span class="contact-label">GITHUB PROFILE</span>
+						<span class="contact-val">@mkannanradhakrishnan</span>
+					</div>
+					<span class="contact-action">Follow ↗</span>
+				</a>
+			</div>
+
+			<div class="transmission-foot">
+				<span>Designed &amp; Engineered by Kannan Radhakrishnan M &bull; 2026</span>
+				<span class="foot-signal">SIGNAL: STRONG &bull; 60FPS SYNCHRONIZED</span>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<!-- Core Script & Interactive Chatbot -->
 <script src="script.js"></script>
 <script src="chatbot.js"></script>
 </body>

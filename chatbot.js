@@ -32,6 +32,15 @@
         description: 'A live e-commerce web storefront built for a textiles brand featuring responsive catalog browsing, mobile-first layouts, and smooth micro-interactions.'
       },
       {
+        name: 'WorkTrack – Employee Attendance & Salary Management System',
+        type: 'Attendance & Payroll Management · Web App',
+        url: 'https://work-track-mauve-psi.vercel.app/login',
+        github: 'https://github.com/mkannanradhakrishnan',
+        languages: ['Employee Login', 'Attendance Tracking', 'Salary Management'],
+        technologies: ['Responsive Web App', 'Vercel Deployment', 'Git & GitHub'],
+        description: 'A live web-based management system designed to streamline employee attendance tracking and salary management behind a dedicated login portal.'
+      },
+      {
         name: 'KRM AI Portfolio & Intelligent Assistant',
         type: 'Interactive Web Application · AI Assistant',
         url: 'https://github.com/mkannanradhakrishnan',
@@ -115,12 +124,13 @@
     if (isNav('project')) {
       scrollToSection('projects');
       return {
-        reply: `Scrolled to the **Projects** section! Kannan built the **Sri Krishna Textiles** e-commerce storefront website.`,
+        reply: `Scrolled to the **Projects** section! Featured builds include **Sri Krishna Textiles**, **WorkTrack – Employee Attendance & Salary Management System**, and the **KRM AI Portfolio & Intelligent Assistant**.`,
         actions: [
           { label: '🛍️ Open Live Storefront', url: 'https://sri-krishna-textiles-psk-mu.vercel.app/' },
+          { label: '🚀 Open WorkTrack', url: 'https://work-track-mauve-psi.vercel.app/login' },
           { label: '💼 Contact Kannan', action: 'contact' }
         ],
-        suggestions: ['What are his skills?', 'Tell me about Kannan', 'How can I hire him?']
+        suggestions: ['Tell me about WorkTrack', 'What are his skills?', 'How can I hire him?']
       };
     }
 
@@ -188,7 +198,20 @@
     }
 
     // 6. Projects / Work / Portfolio
-    if (q.includes('project') || q.includes('work') || q.includes('built') || q.includes('portfolio') || q.includes('sri krishna') || q.includes('textiles') || q.includes('storefront') || q.includes('app') || q.includes('assistant') || q.includes('website')) {
+    if (q.includes('project') || q.includes('work') || q.includes('built') || q.includes('portfolio') || q.includes('sri krishna') || q.includes('textiles') || q.includes('storefront') || q.includes('worktrack') || q.includes('work track') || q.includes('attendance') || q.includes('salary') || q.includes('employee') || q.includes('payroll') || q.includes('app') || q.includes('assistant') || q.includes('website')) {
+      if (q.includes('worktrack') || q.includes('work track') || q.includes('attendance') || q.includes('salary') || q.includes('employee') || q.includes('payroll')) {
+        const proj = PORTFOLIO_DATA.projects[1];
+        return {
+          reply: `Here are details on **${proj.name}**:\n\n• **Type:** ${proj.type}\n• **Core Modules:** ${proj.languages.join(', ')}\n• **Deployment & Tools:** ${proj.technologies.join(', ')}\n• **Description:** ${proj.description}\n• **Status:** Live on Vercel 🚀`,
+          actions: [
+            { label: '🚀 Open WorkTrack', url: proj.url },
+            { label: '🐙 View on GitHub', url: proj.github },
+            { label: '📂 Jump to Projects', action: 'projects' }
+          ],
+          suggestions: ['Tell me about Sri Krishna Textiles', 'Tell me about the AI Portfolio', 'How to contact Kannan?']
+        };
+      }
+
       if (q.includes('sri krishna') || q.includes('textiles') || q.includes('storefront')) {
         const proj = PORTFOLIO_DATA.projects[0];
         return {
@@ -198,32 +221,34 @@
             { label: '🐙 View on GitHub', url: proj.github },
             { label: '📂 Jump to Projects', action: 'projects' }
           ],
-          suggestions: ['Tell me about the AI Portfolio project', 'What are his tech skills?', 'How to contact Kannan?']
+          suggestions: ['Tell me about WorkTrack', 'Tell me about the AI Portfolio project', 'How to contact Kannan?']
         };
       }
 
       if (q.includes('ai') || q.includes('assistant') || q.includes('intelligent') || q.includes('bot') || q.includes('krm')) {
-        const proj = PORTFOLIO_DATA.projects[1];
+        const proj = PORTFOLIO_DATA.projects[2];
         return {
           reply: `Here are details on **${proj.name}**:\n\n• **Type:** ${proj.type}\n• **Languages:** ${proj.languages.join(', ')}\n• **Technologies:** ${proj.technologies.join(', ')}\n• **Description:** ${proj.description}\n• **Features:** Dynamic typewriter motion, page entrance animations, Web Audio synthesizer, and 3D card tilt physics!`,
           actions: [
             { label: '🐙 View on GitHub', url: proj.github },
             { label: '📂 Jump to Projects', action: 'projects' }
           ],
-          suggestions: ['Tell me about Sri Krishna Textiles', 'What skills does he have?', 'Can I hire Kannan?']
+          suggestions: ['Tell me about WorkTrack', 'Tell me about Sri Krishna Textiles', 'Can I hire Kannan?']
         };
       }
 
       const p1 = PORTFOLIO_DATA.projects[0];
       const p2 = PORTFOLIO_DATA.projects[1];
+      const p3 = PORTFOLIO_DATA.projects[2];
       return {
-        reply: `Kannan has built two highlighted projects showcasing his frontend, backend, and interactive development skills:\n\n1. **${p1.name}** (${p1.languages.join(', ')}) — ${p1.description}\n\n2. **${p2.name}** (${p2.languages.join(', ')}) — ${p2.description}`,
+        reply: `Kannan has built three highlighted projects showcasing his frontend, web application, and interactive development skills:\n\n1. **${p1.name}** (${p1.languages.join(', ')}) — ${p1.description}\n\n2. **${p2.name}** (${p2.languages.join(', ')}) — ${p2.description}\n\n3. **${p3.name}** (${p3.languages.join(', ')}) — ${p3.description}`,
         actions: [
           { label: '🚀 Visit Sri Krishna Textiles', url: p1.url },
+          { label: '🚀 Open WorkTrack', url: p2.url },
           { label: '🐙 GitHub Profile', url: PORTFOLIO_DATA.contact.github },
           { label: '📂 Jump to Projects', action: 'projects' }
         ],
-        suggestions: ['Tell me about Sri Krishna Textiles', 'Tell me about the AI Portfolio', 'How can I contact Kannan?']
+        suggestions: ['Tell me about WorkTrack', 'Tell me about Sri Krishna Textiles', 'Tell me about the AI Portfolio']
       };
     }
 
@@ -297,7 +322,7 @@
     // 13. Help / What can you do
     if (q.includes('help') || q.includes('what can you do') || q.includes('commands') || q.includes('options')) {
       return {
-        reply: `I can answer all your questions regarding Kannan! For example:\n• Ask about his **background & degree**\n• Explore his **frontend, backend, & AI skills**\n• Check out the **Sri Krishna Textiles project**\n• View his **GitHub profile (@mkannanradhakrishnan)**\n• Get his **phone number or email**\n• Tell me to navigate to any section!`,
+        reply: `I can answer all your questions regarding Kannan! For example:\n• Ask about his **background & degree**\n• Explore his **frontend, backend, & AI skills**\n• Check out **Sri Krishna Textiles** and **WorkTrack**\n• View his **GitHub profile (@mkannanradhakrishnan)**\n• Get his **phone number or email**\n• Tell me to navigate to any section!`,
         suggestions: ['Who is Kannan?', 'What are his skills?', 'Show me his projects', 'GitHub Profile']
       };
     }
@@ -326,7 +351,10 @@ Profile Details:
 - Email: mradhakrishnan360@gmail.com
 - GitHub: https://github.com/mkannanradhakrishnan (@mkannanradhakrishnan)
 - Skills: Frontend (HTML, CSS, JavaScript, responsive design), Backend (Node.js, APIs), AI Exploration (Gemini API), Learning React & System Design.
-- Projects: Sri Krishna Textiles (live e-commerce fashion storefront website: https://sri-krishna-textiles-psk-mu.vercel.app/).
+- Projects:
+  1. Sri Krishna Textiles (live e-commerce fashion storefront website: https://sri-krishna-textiles-psk-mu.vercel.app/).
+  2. WorkTrack – Employee Attendance & Salary Management System (live web app: https://work-track-mauve-psi.vercel.app/login).
+  3. KRM AI Portfolio & Intelligent Assistant (interactive developer portfolio with AI chat assistant and Web Audio API sound effects).
 - Tone: Helpful, enthusiastic, concise, professional. Keep answers under 3 short paragraphs. Recommend contacting Kannan when relevant.`;
 
     const contents = [
